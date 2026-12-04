@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipAuto</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23262626'/%3E%3Cpath d='M19 14L34 24L19 34Z' fill='white'/%3E%3Crect x='11' y='37' width='26' height='3' rx='1' fill='%239146ff'/%3E%3C/svg%3E">
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #1e1e1e; color: #e6e6e6; font: 16px/1.65 "Segoe UI", system-ui, -apple-system, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 36px; }
+header svg { width: 48px; height: 48px; border-radius: 12px; }
+header a { color: inherit; text-decoration: none; font-weight: 600; font-size: 20px; }
+h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 34px 0 8px; }
+p, li { color: #cfcfcf; }
+a { color: #b99cff; }
+.links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 28px; }
+.btn { display: inline-block; padding: 10px 16px; border-radius: 8px; background: #2c2c2c; border: 1px solid #3a3a3a; color: #e6e6e6; text-decoration: none; }
+.btn.main { background: #9146ff; border-color: #9146ff; color: #fff; }
+footer { margin-top: 56px; color: #8c8c8c; font-size: 14px; border-top: 1px solid #2f2f2f; padding-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+<header><svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#262626" stroke="#383838"/><path d="M19 14L34 24L19 34Z" fill="#fff"/><rect x="11" y="37" width="26" height="3" rx="1" fill="#9146ff"/></svg><a href="./">ClipAuto</a></header>
+<h1>Turn Twitch streams into short clips</h1>
+<p>ClipAuto is a desktop application for Windows that runs entirely on the creator's own computer. It finds the best moments of a recorded stream, edits them into vertical short videos, and lets the creator review each clip. When the creator approves a clip, ClipAuto can send it to their own TikTok account as a draft, so they can finish editing and publish it themselves in the TikTok app.</p>
+<h2>How it uses TikTok</h2>
+<ul>
+<li>The creator connects their TikTok account with TikTok Login Kit.</li>
+<li>ClipAuto only uploads a video when the creator clicks the send button for that clip.</li>
+<li>Videos arrive in the creator's TikTok inbox as drafts. Nothing is published automatically.</li>
+</ul>
+<div class="links">
+<a class="btn main" href="https://www.twitch.tv/ltshiryu">Twitch channel</a>
+<a class="btn" href="terms.html">Terms of Service</a>
+<a class="btn" href="privacy.html">Privacy Policy</a>
+</div>
+<footer>ClipAuto, a personal tool made for the Twitch channel ltshiryu.</footer>
+</main>
+</body>
+</html>
